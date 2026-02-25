@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PDF RAG Assistant</title>
+</head>
+<body>
+    <h1>Upload PDF</h1>
+    {% if success_message %}
+        <p style="color: green; font-weight: bold;">{{ success_message }}</p>
+    {% endif %}
+    <form action="/upload/" method="post" enctype="multipart/form-data">
+        <input type="file" name="file">
+        <button type="submit">Upload</button>
+    </form>
+
+    <h2>Ask Question</h2>
+    <form action="/ask/" method="post">
+        <input type="text" name="question">
+        <button type="submit">Ask</button>
+    </form>
+</body>
+</html>
