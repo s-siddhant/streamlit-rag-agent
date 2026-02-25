@@ -1,0 +1,14 @@
+venv/
+env/
+__pycache__/
+*.pyc
+.git/
+.gitignore
+.env
+.env.local
+*.egg-info/
+.DS_Store
+Thumbs.db
+temp_uploads/
+Untitled-1.ipynb
+loe.pdf
